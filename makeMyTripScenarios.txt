@@ -1,0 +1,51 @@
+Make My Trip Flight Booking: 
+A. Positive Scenarios: 
+1. 	Validate user can search flights by entering valid From–To cities
+2. 	Validate user can select One-way, Round Trip, or Multi-City
+3. 	Validate available flights are shown after search
+4. 	Validate user can apply filters (Non-Stop, Airlines, Price)
+5. 	Validate user can select a flight and proceed to review details
+6.	Validate user can enter valid traveller details and proceed
+7.	Validate user can add extras (baggage, insurance)
+8.	Validate correct fare summary is displayed
+9. 	Validate the when the fare price changes the system asks confirmation from user
+10. Validate user is able to apply gift card or wallet during the time of payment
+11.	Validate user can complete payment successfully and booking is confirmed
+12.	Validate ticket/PNR number is generated
+13.	Validate confirmation email/SMS is sent after booking
+ 
+
+B. Negative Scenarios: 
+1. 	Validate mandatory message when From and To fields are empty 
+2. 	Validate user can't select past departure date from the calendar
+3. 	Validate refund is triggerred if the flight is not booked and the money is debited
+4. 	Validate the seat is not available for another user when one user is completing the payment
+5. 	Validate invalid passport number for invalid booking 
+6. 	Validate invalid or expiry promo code applied 
+7. 	Validate invalid passenger data validation in a group booking even if one passenger details are wrong
+8. 	Validate Add-on service Api Failure
+9. 	Validate Real-time currency conversion failure in case of International booking 
+10.	Validate Upload of Incorrect Travel Document for International Travel 
+
+C. End to End Scenarios: 
+Scenario 1: Successful Flight Booking
+1. 	Launch MakeMyTrip website.
+2.	Select From → To cities.
+3.	Choose travel date, number of passengers.
+4.	Click Search → View list of flights.
+5.	Apply filters and select a valid flight.
+6.	Enter traveller details.
+7.	Add baggage/insurance if needed.
+8.	Review fare summary.
+9.	Proceed to payment → Make payment via UPI or card.
+10.	Verify booking success and PNR generation.
+11. Verify confirmation email & SMS.
+
+Scenario 2: Payment Failure Flow
+1.	Search → Select flight.
+2. 	Enter traveller details.
+3.	Proceed to payment.
+4.	Simulate payment failure (e.g., Insufficient funds).
+5.	Verify error message + Retry option.
+6.	Booking should NOT be created.
+

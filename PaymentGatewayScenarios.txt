@@ -1,0 +1,38 @@
+Payment Gateway Scenarios: 
+A. Positive Test Scenarios: 
+1. Validate User can add a Valid bank Account 
+2. Validate UPI Id is generated after adding bank account 
+3. Validate user can send money to Contact / UPI Id/ Bank Account / QR Code
+4. Validate User can receive money 
+5. Validate user can check bank balance
+6. Validate user can add a Rupay Card and can pay via UPI app
+7. Validate user can see all the payment details 
+8. Validate user can recharge and pay bills 
+9. Validate user can check their Cibil Score
+10.Validate user can view Autopay details 
+
+B. Negative Scenarios: 
+1. Validate error message on entering Invalid Pin 
+2. Validate 0 or negative amount can't be entered 
+3. Validate Transaction fails if the internet is lost 
+4. Validate user cannot add invalid bank account 
+5. Validate user gets insufficient message when account balance is not upto the payment required
+6. Validate Daily Transaction Limit validation 
+7. Vaidate user is blocked after multiple wrong UPI PIN attempts.
+8. Valdate error on sending money to non-existing UPI ID.
+9. Validate app timeout due to inactivity during payment.
+10. Validate payment failure when server is down.
+
+C. End-to-End Payment Scenario
+
+1.	Open PhonePe/Google Pay.
+2.	Select "Send Money."
+3.	Enter recipient UPI ID or scan QR.
+4.	Enter amount.
+5.	Confirm bank account.
+6.	Enter UPI PIN.
+7.	Payment processed → Success screen.
+8.	Verify SMS + in-app notification.
+9.	Verify transaction visible in history.
+10.	Verify recipient gets the money.
+

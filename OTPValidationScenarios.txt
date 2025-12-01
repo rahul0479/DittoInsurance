@@ -1,0 +1,36 @@
+OTP Validation Scenarios: 
+A. Positive Test Scenarios: 
+1. Validate OTP is sent to registered mobile/email
+2. Validate User enters correct OTP 
+3. Validate OTP auto-read feature on trusted device
+4. Validate the Use of backup codes instead of OTP
+5. Validate OTP resent successfully on resending the OTP 
+6. Validate masking of OTP input field
+7. Validate system accepts OTP within time limit
+8. Validate new OTP is generated on each request
+9. Validate successfull transaction with Correct OTP 
+10.Validate Cancel button on the OTP Page
+
+B. Negative Scenarios: 
+1. Validate system shows error for wrong OTP
+2. Validate OTP expires after configured time
+3. Validate user cannot login using expired OTP 
+4. Validate user cannot proceed without entering OTP 
+5. Validate user cannot enter more digits than required
+6. Validate system blocks user after multiple incorrect attempts
+7. Vaidate OTP does not arrive due to network issues
+8. Valdate system behavior when user enters a blank OTP
+9. Validate OTP gateway timeout
+10. Validate OTP flooding scenario
+
+C. End-to-End Payment Scenario
+
+1.	User enters username & password
+2.	System triggers OTP to registered mobile/email
+3.	User receives OTP
+4.	User enters OTP; system validates
+5.	On success → User is logged in
+6.	On failure → Show error & retry options
+7.	If OTP expires → User must request a new OTP
+8.	On repeated failures → Account temporarily locked
+
